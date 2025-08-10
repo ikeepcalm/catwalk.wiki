@@ -89,10 +89,10 @@ public class CatwalkAddon extends JavaPlugin {
 public class YourEndpoint {
 
     @OpenApi(
-            path = "/police/request/coordinates",
+            path = "/action",
             methods = HttpMethod.POST,
-            description = "Initiates a teleport request for a police officer with notification period",
-            tags = {"Police Teleport"},
+            description = "Calls for server action",
+            tags = {"Actions"},
     )
     @BridgeEventHandler(description = "Initiates police teleport request", logRequests = true, scopes = {"police"})
     public BridgeApiResponse<TeleportResponse> endpointMethod(@BridgeRequestBody ActionRequest request) {
