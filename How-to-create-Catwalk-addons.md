@@ -27,9 +27,9 @@ Include the Catwalk dependency in your project.
 For Gradle:
 ```java
 dependencies {
-	implementation 'com.github.ikeepcalm:catwalk:v.0.8'
-    	compileOnly("io.javalin:javalin-bundle:6.6.0")
-    	compileOnly("io.javalin.community.openapi:javalin-openapi-plugin:6.6.0")
+	implementation ("com.github.ikeepcalm:catwalk:v.0.8")
+	compileOnly("io.javalin:javalin-bundle:6.6.0")
+	compileOnly("io.javalin.community.openapi:javalin-openapi-plugin:6.6.0")
 }
 ```
 
@@ -101,9 +101,9 @@ public class YourEndpoint {
 }
 ```
 
-**@BridgeEventHandler()** marks your method as endpoint
-**@OpenApi()** allows to set path, HTTP methods, document response / request bodies, set description, etc.
-**BridgeApiResponse<>** is generic class for providing unified response:
+- **@BridgeEventHandler()** marks your method as endpoint
+- **@OpenApi()** allows to set path, HTTP methods, document response / request bodies, set description, etc.
+- **BridgeApiResponse<>** is generic class for providing unified response:
 
 ```json
 {
